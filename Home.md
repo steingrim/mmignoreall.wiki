@@ -7,7 +7,7 @@ The mmignoreall package alters the code of m-mf/m&mf. Because of this, it must '
 
 You can do this two ways.
 
-### Install or uninstall and reinstall mmignoreall or.
+#### Install or uninstall and reinstall mmignoreall or.
 
 
 ### Have the mmignore folder display below any m-mf/m&mf folders.
