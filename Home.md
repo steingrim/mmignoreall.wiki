@@ -10,6 +10,7 @@ You can do this two ways.
 #### Install or uninstall and reinstall mmignoreall (or)
 
 
-#### Have the mmignore folder display below any m-mf/m&mf folders.
+#### Have the mmignore folder display below any m-mf/m&mf folders. 
+[Note: You don't have to do anything if the folder is already below the m-mf/m&mf folders]
 
 ![shows gif of how to drag the mmignore folder to change its placement.](https://i.gyazo.com/68bb33c95af522b99bcedd7b481858ab.gif)
