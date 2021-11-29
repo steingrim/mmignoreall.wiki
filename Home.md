@@ -1,5 +1,7 @@
 Welcome to the mmignoreall wiki!
 
+# Where to download.
+[download mmignoreall here](https://github.com/steingrim/mmignoreall/raw/main/build/mmignoreall.mpackage)
 
 ## mmignoreall loading order.
 
