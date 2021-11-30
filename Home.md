@@ -1,6 +1,15 @@
 Welcome to the mmignoreall wiki!
 
-# Where to download.
+A little more complete than many others circulating and contains a help to explain the options.
+
+# Use
+**Syntax:** mmginoreall < note the 'all'>. The entirety of the code can be found inside this alias.
+
+Understand that setting defs or misc means m&m will ignore those 'even' if you select them in defup/keepup.
+
+Also for those of you who have patched riding to work, turn it back on if you do all, on, or misc.
+
+# Download.
 [download mmignoreall here](https://github.com/steingrim/mmignoreall/raw/main/build/mmignoreall.mpackage)
 
 # Installation.
@@ -15,6 +24,8 @@ I like to empty out my downloads so I move these files into my profiles, but you
 ## Package loading order.
 
 Checking mmignoreall loading order or alias placement.
+
+#
 
 
 The mmignoreall package alters the dozens of the configuration settings of m-mf/m&mf. Because of this, it must 'load' after m-mf/m&mf does.
@@ -37,4 +48,3 @@ Code loads generally in the order it is installed so you can do any of the follo
 
 1. Install mmignoreall package after m-mf/m&mf is installed.
 1. Remove mmignoreall package and re-install mmignore package after m-mf/m&mf is installed.
-
