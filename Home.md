@@ -31,7 +31,7 @@ You can make sure that the mmignore folder is below the mm ones like:
 
 ![shows gif of how to drag the mmignore folder to change its placement.](https://i.gyazo.com/68bb33c95af522b99bcedd7b481858ab.gif)
 
-#### Via Install
+#### or Via Install
 
 Code loads generally in the order it is installed so you can do any of the following:
 
