@@ -40,7 +40,7 @@ Have the mmignore folder is after any m-mf/m&mf folders.
 
 You can make sure that the mmignore folder is below the mm ones like:
 
-![shows gif of how to drag the mmignore folder to change its placement.](https://i.gyazo.com/68bb33c95af522b99bcedd7b481858ab.gif)
+![shows gif of how to drag the mmignore folder to change its placement.](https://i.gyazo.com/34edbf324209e956cd23fc59a6b7574c.gif)
 
 #### or Via Install
 
