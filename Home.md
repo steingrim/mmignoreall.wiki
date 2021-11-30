@@ -4,18 +4,27 @@ Welcome to the mmignoreall wiki!
 [download mmignoreall here](https://github.com/steingrim/mmignoreall/raw/main/build/mmignoreall.mpackage)
 
 # Installation.
+
 You will find that mmignoreall is downloaded as an mpackage called "mmignoreall.mpackage" and is probably in your 'Downloads' folder.
+
+The mmignoreall.mpackage is meant to be installed though the mudlet 
 
 I like to empty out my downloads so I move these files into my profiles, but you may be able to install directly from your 'Downloads' folder.
 
 
-## mmignoreall loading order.
+## mmignoreall loading order or alias placement.
 
-The mmignoreall package alters the code of m-mf/m&mf. Because of this, it must 'load' after m-mf/m&mf does.
+The mmignoreall package alters the dozens of the configuration settings of m-mf/m&mf. Because of this, it must 'load' after m-mf/m&mf does.
 
 You can do this two ways.
 
 #### Install or uninstall and reinstall mmignoreall (or)
+
+You can remove and re-install the mmignore.mpackage
+  or
+You can make sure that the mmignore folder is below the mm ones like:
+
+
 
 
 #### Have the mmignore folder display below any m-mf/m&mf folders. 
