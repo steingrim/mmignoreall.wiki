@@ -23,21 +23,17 @@ You can do this two ways.
 
 #### Via Install
 
-Code loads generally in the ordre is is installed so you can.
+Code loads generally in the order it is installed so you can do any of the following:
 
+1. Check and make sure that the mmignore folder in aliases is below/under see gif following.
 1. Install mmignoreall package after m-mf/m&mf is installed.
-1. Install mmignoreall package after m-mf/m&mf is installed.
-1. Install mmignoreall package after m-mf/m&mf is installed.
+1. Remove mmignoreall package and re-install mmignore package after m-mf/m&mf is installed.
 
 
-You can remove and re-install the mmignore.mpackage
-  or
 You can make sure that the mmignore folder is below the mm ones like:
 
 
-
-
-#### Have the mmignore folder display below any m-mf/m&mf folders. 
+#### Have the mmignore folder is after any m-mf/m&mf folders. 
 [Note: You don't have to do anything if the folder is already below the m-mf/m&mf folders]
 
 ![shows gif of how to drag the mmignore folder to change its placement.](https://i.gyazo.com/68bb33c95af522b99bcedd7b481858ab.gif)
