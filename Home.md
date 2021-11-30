@@ -12,13 +12,23 @@ The mmignoreall.mpackage is meant to be installed though the mudlet
 I like to empty out my downloads so I move these files into my profiles, but you may be able to install directly from your 'Downloads' folder.
 
 
-## mmignoreall loading order or alias placement.
+## Package loading order.
+
+Checking mmignoreall loading order or alias placement.
+
 
 The mmignoreall package alters the dozens of the configuration settings of m-mf/m&mf. Because of this, it must 'load' after m-mf/m&mf does.
 
 You can do this two ways.
 
-#### Install or uninstall and reinstall mmignoreall (or)
+#### Via Install
+
+Code loads generally in the ordre is is installed so you can.
+
+1. Install mmignoreall package after m-mf/m&mf is installed.
+1. Install mmignoreall package after m-mf/m&mf is installed.
+1. Install mmignoreall package after m-mf/m&mf is installed.
+
 
 You can remove and re-install the mmignore.mpackage
   or
