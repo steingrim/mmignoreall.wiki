@@ -20,28 +20,20 @@ Checking mmignoreall loading order or alias placement.
 The mmignoreall package alters the dozens of the configuration settings of m-mf/m&mf. Because of this, it must 'load' after m-mf/m&mf does.
 
 You can do this two ways:
-1. How the package is installed.
-1. or the order of folders within the **mudlet code editor**.
+1. The order of folders within the **mudlet code editor**.
+1. or how the package is installed.
 
-
-#### Have the mmignore folder is after any m-mf/m&mf folders. 
+#### Via folder placement.
+Have the mmignore folder is after any m-mf/m&mf folders. 
 [Note: You don't have to do anything if the folder is already below the m-mf/m&mf folders]
 
+You can make sure that the mmignore folder is below the mm ones like:
 ![shows gif of how to drag the mmignore folder to change its placement.](https://i.gyazo.com/68bb33c95af522b99bcedd7b481858ab.gif)
 
 #### Via Install
 
 Code loads generally in the order it is installed so you can do any of the following:
 
-1. Check and make sure that the mmignore folder in aliases is below/under see gif following.
 1. Install mmignoreall package after m-mf/m&mf is installed.
 1. Remove mmignoreall package and re-install mmignore package after m-mf/m&mf is installed.
 
-
-You can make sure that the mmignore folder is below the mm ones like:
-
-
-#### Have the mmignore folder is after any m-mf/m&mf folders. 
-[Note: You don't have to do anything if the folder is already below the m-mf/m&mf folders]
-
-![shows gif of how to drag the mmignore folder to change its placement.](https://i.gyazo.com/68bb33c95af522b99bcedd7b481858ab.gif)
