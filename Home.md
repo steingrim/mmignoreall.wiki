@@ -3,6 +3,12 @@ Welcome to the mmignoreall wiki!
 # Where to download.
 [download mmignoreall here](https://github.com/steingrim/mmignoreall/raw/main/build/mmignoreall.mpackage)
 
+# Installation.
+You will find that mmignoreall is downloaded as an mpackage called "mmignoreall.mpackage" and is probably in your 'Downloads' folder.
+
+I like to empty out my downloads so I move these files into my profiles, but you may be able to install directly from your 'Downloads' folder.
+
+
 ## mmignoreall loading order.
 
 The mmignoreall package alters the code of m-mf/m&mf. Because of this, it must 'load' after m-mf/m&mf does.
