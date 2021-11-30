@@ -19,7 +19,9 @@ Checking mmignoreall loading order or alias placement.
 
 The mmignoreall package alters the dozens of the configuration settings of m-mf/m&mf. Because of this, it must 'load' after m-mf/m&mf does.
 
-You can do this two ways.
+You can do this two ways:
+1. How the package is installed
+1. or the order of folders within the **mudlet code editor**.
 
 #### Via Install
 
